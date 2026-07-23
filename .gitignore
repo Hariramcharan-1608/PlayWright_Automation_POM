@@ -1,0 +1,35 @@
+node_modules/
+dist/
+test-results/
+playwright-report/
+blob-report/
+.playwright-mcp/
+
+# Visual regression snapshots (generated locally per OS)
+# Uncomment below if you want to commit baselines:
+# !tests/**/*.png
+*.png
+
+# Personal / interview prep (don't push)
+docs/interview-prep.md
+
+# IDE
+.vscode/
+.idea/
+.kiro/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+npm-debug.log*
+
+# TypeScript
+*.tsbuildinfo

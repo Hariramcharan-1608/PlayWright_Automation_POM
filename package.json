@@ -1,0 +1,38 @@
+{
+  "name": "playwright-automation-framework",
+  "version": "1.0.0",
+  "description": "Enterprise Playwright Test Framework with Page Object Model - E-Commerce Automation",
+  "scripts": {
+    "test": "npx playwright test --project=chromium",
+    "test:all": "npx playwright test",
+    "test:headed": "npx playwright test --headed --project=chromium",
+    "test:debug": "npx playwright test --debug",
+    "test:ui": "npx playwright test --ui",
+    "test:mobile": "npx playwright test --project=mobile-chrome --project=mobile-safari",
+    "test:cross-browser": "npx playwright test --project=chromium --project=firefox --project=edge",
+    "test:e2e": "npx playwright test saucedemo-e2e",
+    "test:security": "npx playwright test saucedemo-security",
+    "test:accessibility": "npx playwright test saucedemo-accessibility",
+    "test:visual": "npx playwright test saucedemo-visual",
+    "test:performance": "npx playwright test saucedemo-performance",
+    "test:special-users": "npx playwright test saucedemo-special-users",
+    "test:trace": "npx playwright test --trace on",
+    "report": "npx playwright show-report"
+  },
+  "keywords": [
+    "playwright",
+    "testing",
+    "automation",
+    "e2e",
+    "page-object-model",
+    "typescript"
+  ],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.61.1",
+    "@types/node": "^26.0.1",
+    "typescript": "^5.5.0"
+  }
+}
